@@ -68,7 +68,7 @@ public class CustomKeyItem extends AbstractKeyItem {
 }
 ```
 ## `KeyItem#canUseKey`
-`KeyItem#canUseKey` is used internally, meaning in it's used in `tryUseKey`, and is good for key-dependent clauses.
+`KeyItem#canUseKey` is used internally, meaning it's used in `tryUseKey`, and is good for key-dependent clauses.
 
 
 Take a look at [NormalKeyItem](https://github.com/justanoval/Lockable/tree/main/src/main/java/io/github/justanoval/lockable/items/key/NormalKeyItem) to understand when to use `LockItem#canUseKey` over `KeyItem#canUseKey`. 
