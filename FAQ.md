@@ -4,6 +4,8 @@ Out of all the communities, I've found a lot more comfort in Quilt's. That said,
 ## Will you ever port it to Forge/NeoForge/Fabric?
 I don't imagine so. If the mod gets enough attention, there is a chance, but do not count on it. I am very very busy and do this in my free time.
 
+That said, I don't really need to port to Fabric—Quilt works with most Fabric mods.
+
 ## Can you back-port it to 1.X.X?
 Likely not.
 
