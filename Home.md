@@ -10,8 +10,8 @@ _ModMenu_.
 ### Curious on the state of development?
 If you want to know what features are currently being worked on, check out the [latest milestone](https://github.com/justanoval/Lockable/milestones). There, you'll see all the issues I plan to work on for the next update.
 
-## Features
+# Features
 To learn more about the features the mod offers, check out the [Features](https://github.com/justanoval/Lockable/wiki/Features) page.
 
-## Development
+# Development
 To learn how to create your own locks and keys, check out the [Development](https://github.com/justanoval/Lockable/wiki/Development) page.
