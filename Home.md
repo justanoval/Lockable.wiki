@@ -1,6 +1,4 @@
 ![The banner for the Lockable mod.](https://files.catbox.moe/m1t67w.png)
-
-# Lockable Wiki
 ![]()<img align="right" width="160" src="https://files.catbox.moe/p6ni4e.png">
 
 Lockable is a Minecraft mod for Quilt loader. It adds locks and keys to allow players to protect their items, or steal from others.
