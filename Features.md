@@ -11,8 +11,10 @@ A standard lock made from **Netherite Scrap**.
 ## Golden Key
 ![]()
 <img align="right" width="160" src="https://files.catbox.moe/9huzmw.png" alt="The recipe for a golden key; a shaped recipe as follows from left-to-right: golden ingot, golden nugget, golden nugget.">
+A standard lock made from gold.
 - Can unlock a **Scrap Lock** that shares the same name, named in an anvil.
 	- If the key is unnamed, it can only open unnamed locks.
+- Can be put inside of a keychain.
 ## Keychain
 - Function similarly to a bundle.
 - Can hold up to 6 keys (configurable).
