@@ -1,5 +1,7 @@
 # Items
 ## Scrap Lock
+![]()
+<img align="right" width="160" src="https://files.catbox.moe/aclrbo.png" alt="The recipe for a scrap lock; a shapeless recipe including a piece of Netherite scrap and a tripwire hook.">
 A standard lock made from **Netherite Scrap**.
 - Can be placed on any block extending `LockableContainerBlockEntity` (vanilla) or `LockableBlockEntity` (modded).
 	- Chests, barrels, furnaces, dispensers, etc.
@@ -7,6 +9,8 @@ A standard lock made from **Netherite Scrap**.
 	- If the lock is unnamed, it can be unlocked by _any_ key, regardless of the name.
 - Is fireproof.
 ## Golden Key
+![]()
+<img align="right" width="160" src="https://files.catbox.moe/9huzmw.png" alt="The recipe for a golden key; a shaped recipe as follows from left-to-right: golden ingot, golden nugget, golden nugget.">
 - Can unlock a **Scrap Lock** that shares the same name, named in an anvil.
 	- If the key is unnamed, it can only open unnamed locks.
 ## Keychain
