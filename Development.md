@@ -1,5 +1,7 @@
 # Getting Started
-Maven
+First, add the dependency to your project with Maven or Gradle.
+
+## Using Maven
 ```xml
 <dependency>
   <groupId>io.github.justanoval</groupId>
@@ -8,7 +10,7 @@ Maven
 </dependency> 
 ```
 
-Gradle
+## UsingGradle
 ```gradle
 dependencies {
     implementation 'io.github.justanoval:lockable:1.0.0+1.21'
