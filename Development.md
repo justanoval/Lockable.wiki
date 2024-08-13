@@ -1,7 +1,19 @@
-This page is WORK IN PROGRESS.
-
 # Getting Started
-This is where my Maven stuff will go.
+Maven
+```xml
+<dependency>
+  <groupId>io.github.justanoval</groupId>
+  <artifactId>lockable</artifactId>
+  <version>1.0.0+1.21</version>
+</dependency> 
+```
+
+Gradle
+```gradle
+dependencies {
+    implementation 'io.github.justanoval:lockable:1.0.0+1.21'
+}
+```
 # Custom Locks
 To create a custom lock, register a `LockItem`. To do this, I recommend extending `AbstractLockItem`.
 
