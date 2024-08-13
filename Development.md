@@ -10,7 +10,7 @@ First, add the dependency to your project with Maven or Gradle.
 </dependency> 
 ```
 
-## UsingGradle
+## Using Gradle
 ```gradle
 dependencies {
     implementation 'io.github.justanoval:lockable:1.0.0+1.21'
