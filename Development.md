@@ -1,3 +1,6 @@
+# Notice
+This wiki is under development, and currently you are unable to add the dependency to your project.
+
 # Getting Started
 First, add the dependency to your project with Maven or Gradle.
 
